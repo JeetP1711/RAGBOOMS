@@ -1,6 +1,14 @@
 # RAGBOOMS
 
-Personal brand + technology studio website for Jeet Patel, with a dynamic project portfolio and a private admin CMS.
+The website of RAGBOOMS, the technology studio of Jeet Patel, with a dynamic project portfolio and a private admin CMS.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=white)
+
+**Live:** [ragbooms.vercel.app](https://ragbooms.vercel.app)
 
 - **Frontend:** React 18, TypeScript, Vite, Tailwind CSS v4, Framer Motion, Lucide
 - **Backend:** Supabase (Postgres, Auth, Storage, Row Level Security)
@@ -12,6 +20,8 @@ Personal brand + technology studio website for Jeet Patel, with a dynamic projec
 ## 1. Run it locally
 
 ```bash
+git clone https://github.com/JeetP1711/RAGBOOMS.git
+cd RAGBOOMS
 npm install
 npm run dev
 ```
@@ -171,3 +181,7 @@ src/
   are set per page in the browser, which Google handles; social-network link previews (which do not run
   JavaScript) show the default tags from `index.html`.
 - Not built yet: blog / engineering journal, newsletter, light mode, analytics display.
+
+---
+
+Built by [Jeet Patel](https://github.com/JeetP1711)
